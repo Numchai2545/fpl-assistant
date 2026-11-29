@@ -1,0 +1,377 @@
+{
+  "schema_version": 2,
+  "model_version": "0.5.0",
+  "gw": 13,
+  "config_hash": "e5b5a6d42a3cea31d8b72ca8e21ec791f9a10efc73e38ff3dcea925626c0e8b6",
+  "season": "2026",
+  "provenance": {
+    "bootstrap": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.445303+00:00"
+    },
+    "fixtures": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.468255+00:00"
+    },
+    "entry_entry6014213": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.595348+00:00"
+    },
+    "entry_history_entry6014213": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.710401+00:00"
+    },
+    "entry_transfers_entry6014213": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.811293+00:00"
+    },
+    "picks_gw12_entry6014213": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.912646+00:00"
+    },
+    "element_15": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.966583+00:00"
+    },
+    "element_26": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.978523+00:00"
+    },
+    "element_31": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:34.989494+00:00"
+    },
+    "element_52": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.083499+00:00"
+    },
+    "element_53": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.095672+00:00"
+    },
+    "element_60": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.107386+00:00"
+    },
+    "element_79": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.119137+00:00"
+    },
+    "element_82": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.130094+00:00"
+    },
+    "element_85": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.141062+00:00"
+    },
+    "element_86": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.152248+00:00"
+    },
+    "element_87": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.163188+00:00"
+    },
+    "element_88": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.174345+00:00"
+    },
+    "element_95": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.185382+00:00"
+    },
+    "element_109": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.196307+00:00"
+    },
+    "element_112": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.207197+00:00"
+    },
+    "element_115": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.218114+00:00"
+    },
+    "element_124": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.229803+00:00"
+    },
+    "element_166": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.240769+00:00"
+    },
+    "element_167": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.251886+00:00"
+    },
+    "element_170": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.263228+00:00"
+    },
+    "element_173": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.274130+00:00"
+    },
+    "element_183": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.285852+00:00"
+    },
+    "element_229": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.386639+00:00"
+    },
+    "element_249": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.399257+00:00"
+    },
+    "element_295": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.410346+00:00"
+    },
+    "element_305": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.422044+00:00"
+    },
+    "element_332": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.433232+00:00"
+    },
+    "element_334": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.444126+00:00"
+    },
+    "element_336": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.455171+00:00"
+    },
+    "element_339": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.466378+00:00"
+    },
+    "element_346": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.477575+00:00"
+    },
+    "element_366": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.488514+00:00"
+    },
+    "element_379": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.499762+00:00"
+    },
+    "element_385": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.510881+00:00"
+    },
+    "element_399": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.524673+00:00"
+    },
+    "element_411": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.535634+00:00"
+    },
+    "element_426": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.547323+00:00"
+    },
+    "element_480": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.558548+00:00"
+    },
+    "element_496": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.569508+00:00"
+    },
+    "element_497": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.580579+00:00"
+    },
+    "element_504": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.591584+00:00"
+    },
+    "element_529": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.603383+00:00"
+    },
+    "element_542": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.615338+00:00"
+    },
+    "element_544": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.715888+00:00"
+    },
+    "element_566": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.727012+00:00"
+    },
+    "element_598": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:35.737943+00:00"
+    },
+    "live_gw12": {
+      "source": "network",
+      "fetched_at": "2026-11-29T10:15:41.025664+00:00"
+    }
+  },
+  "built_at": "2026-11-29T10:15:42.070672+00:00",
+  "deadline": "2026-12-01T18:30:00+00:00",
+  "players": [
+    {
+      "player_id": 15,
+      "name": "Ødegaard",
+      "position": "MID",
+      "model_ep": 3.405,
+      "fpl_ep_next": 4.8,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 79,
+      "name": "Evanilson",
+      "position": "FWD",
+      "model_ep": 4.4432,
+      "fpl_ep_next": 6.0,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 112,
+      "name": "Van Hecke",
+      "position": "DEF",
+      "model_ep": 3.908,
+      "fpl_ep_next": 6.2,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 115,
+      "name": "De Cuyper",
+      "position": "DEF",
+      "model_ep": 2.9076,
+      "fpl_ep_next": 4.0,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 124,
+      "name": "Groß",
+      "position": "MID",
+      "model_ep": 3.5975,
+      "fpl_ep_next": 4.0,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 173,
+      "name": "Thomas",
+      "position": "DEF",
+      "model_ep": 2.9276,
+      "fpl_ep_next": 1.0,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 229,
+      "name": "Tarkowski",
+      "position": "DEF",
+      "model_ep": 0.0,
+      "fpl_ep_next": 0.0,
+      "availability_band": "flagged"
+    },
+    {
+      "player_id": 249,
+      "name": "Barry",
+      "position": "FWD",
+      "model_ep": 3.9503,
+      "fpl_ep_next": 6.8,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 305,
+      "name": "Davis",
+      "position": "DEF",
+      "model_ep": 2.9665,
+      "fpl_ep_next": 2.5,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 399,
+      "name": "Cherki",
+      "position": "MID",
+      "model_ep": 2.2891,
+      "fpl_ep_next": 2.8,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 411,
+      "name": "Haaland",
+      "position": "FWD",
+      "model_ep": 4.6264,
+      "fpl_ep_next": 1.5,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 426,
+      "name": "B.Fernandes",
+      "position": "MID",
+      "model_ep": 4.38,
+      "fpl_ep_next": 4.5,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 496,
+      "name": "Kinsky",
+      "position": "GKP",
+      "model_ep": 3.0428,
+      "fpl_ep_next": 3.8,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 497,
+      "name": "Dubravka",
+      "position": "GKP",
+      "model_ep": 0.1506,
+      "fpl_ep_next": 0.0,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 544,
+      "name": "Xhaka",
+      "position": "MID",
+      "model_ep": 0.0,
+      "fpl_ep_next": 0.0,
+      "availability_band": "flagged"
+    },
+    {
+      "player_id": 68,
+      "name": "Tavernier",
+      "position": "MID",
+      "model_ep": 5.1972,
+      "fpl_ep_next": 3.5,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 183,
+      "name": "Rudoni",
+      "position": "MID",
+      "model_ep": 4.7024,
+      "fpl_ep_next": 5.8,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 236,
+      "name": "Dewsbury-Hall",
+      "position": "MID",
+      "model_ep": 4.0349,
+      "fpl_ep_next": 3.8,
+      "availability_band": "fit"
+    },
+    {
+      "player_id": 86,
+      "name": "Lewis-Potter",
+      "position": "MID",
+      "model_ep": 4.288,
+      "fpl_ep_next": 5.8,
+      "availability_band": "fit"
+    }
+  ]
+}

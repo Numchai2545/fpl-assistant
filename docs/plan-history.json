@@ -1,23 +1,5 @@
 [
   {
-    "built_at": "2026-10-08T19:54:49.884236+00:00",
-    "fetched_at": "2026-10-08T19:54:49.012792+00:00",
-    "gw": 6,
-    "model_version": "0.3.0",
-    "moves": [
-      {
-        "out": "Xhaka",
-        "in": "Schade"
-      },
-      {
-        "out": "João Pedro",
-        "in": "Kostoulas"
-      }
-    ],
-    "expected_points": 66.17,
-    "headline": "พิจารณาย้าย 2 ตัว · กัปตัน Haaland"
-  },
-  {
     "built_at": "2026-10-09T08:57:49.689526+00:00",
     "fetched_at": "2026-10-09T08:57:48.418537+00:00",
     "gw": 6,
@@ -1509,6 +1491,20 @@
       }
     ],
     "expected_points": 45.27,
+    "headline": "ลำดับแรก: Xhaka → Tavernier"
+  },
+  {
+    "built_at": "2026-11-29T10:15:41.025864+00:00",
+    "fetched_at": "2026-11-29T10:15:34.445303+00:00",
+    "gw": 13,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Xhaka",
+        "in": "Tavernier"
+      }
+    ],
+    "expected_points": 45.25,
     "headline": "ลำดับแรก: Xhaka → Tavernier"
   }
 ]
