@@ -1,27 +1,5 @@
 [
   {
-    "built_at": "2026-10-10T18:32:28.082475+00:00",
-    "fetched_at": "2026-10-10T18:32:27.455513+00:00",
-    "gw": 7,
-    "model_version": "0.3.0",
-    "moves": [
-      {
-        "out": "Maguire",
-        "in": "De Cuyper"
-      },
-      {
-        "out": "Gabriel",
-        "in": "Vuskovic"
-      },
-      {
-        "out": "Cherki",
-        "in": "Rogers"
-      }
-    ],
-    "expected_points": 60.04,
-    "headline": "พิจารณาย้าย 3 ตัว · กัปตัน Groß"
-  },
-  {
     "built_at": "2026-10-11T08:45:13.682965+00:00",
     "fetched_at": "2026-10-11T08:45:12.321414+00:00",
     "gw": 7,
@@ -1494,5 +1472,19 @@
     ],
     "expected_points": 53.94,
     "headline": "ลำดับแรก: Xhaka → Tavernier"
+  },
+  {
+    "built_at": "2026-12-02T12:25:13.328171+00:00",
+    "fetched_at": "2026-12-02T12:25:07.975645+00:00",
+    "gw": 14,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Ødegaard",
+        "in": "Rudoni"
+      }
+    ],
+    "expected_points": 48.13,
+    "headline": "ลำดับแรก: Ødegaard → Rudoni"
   }
 ]
