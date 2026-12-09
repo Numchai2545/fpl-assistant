@@ -72,9 +72,9 @@
       ]
     }
   ],
-  "built_at": "พุธ 9 ธ.ค. 2569, 07:40 น.",
-  "built_at_iso": "2026-12-09T00:40:39.853585+00:00",
-  "fetched_at": "2026-12-09T00:40:26.678318+00:00",
+  "built_at": "พุธ 9 ธ.ค. 2569, 21:43 น.",
+  "built_at_iso": "2026-12-09T14:43:17.945591+00:00",
+  "fetched_at": "2026-12-09T14:43:12.119149+00:00",
   "data_sources": [
     "network"
   ],
@@ -82,262 +82,262 @@
   "decision_sources": [
     {
       "name": "bootstrap",
-      "fetched_at": "2026-12-09T00:40:26.678318+00:00",
+      "fetched_at": "2026-12-09T14:43:12.119149+00:00",
       "source": "network"
     },
     {
       "name": "fixtures",
-      "fetched_at": "2026-12-09T00:40:26.704817+00:00",
+      "fetched_at": "2026-12-09T14:43:12.138067+00:00",
       "source": "network"
     },
     {
       "name": "entry_entry6014213",
-      "fetched_at": "2026-12-09T00:40:26.880921+00:00",
+      "fetched_at": "2026-12-09T14:43:12.307416+00:00",
       "source": "network"
     },
     {
       "name": "entry_history_entry6014213",
-      "fetched_at": "2026-12-09T00:40:27.022405+00:00",
+      "fetched_at": "2026-12-09T14:43:12.316037+00:00",
       "source": "network"
     },
     {
       "name": "entry_transfers_entry6014213",
-      "fetched_at": "2026-12-09T00:40:27.027700+00:00",
+      "fetched_at": "2026-12-09T14:43:12.323869+00:00",
       "source": "network"
     },
     {
       "name": "picks_gw14_entry6014213",
-      "fetched_at": "2026-12-09T00:40:27.167896+00:00",
+      "fetched_at": "2026-12-09T14:43:12.332889+00:00",
       "source": "network"
     },
     {
       "name": "element_14",
-      "fetched_at": "2026-12-09T00:40:27.366228+00:00",
+      "fetched_at": "2026-12-09T14:43:12.375785+00:00",
       "source": "network"
     },
     {
       "name": "element_60",
-      "fetched_at": "2026-12-09T00:40:27.510439+00:00",
+      "fetched_at": "2026-12-09T14:43:12.385063+00:00",
       "source": "network"
     },
     {
       "name": "element_68",
-      "fetched_at": "2026-12-09T00:40:27.515782+00:00",
+      "fetched_at": "2026-12-09T14:43:12.393556+00:00",
       "source": "network"
     },
     {
       "name": "element_79",
-      "fetched_at": "2026-12-09T00:40:27.521412+00:00",
+      "fetched_at": "2026-12-09T14:43:12.402844+00:00",
       "source": "network"
     },
     {
       "name": "element_82",
-      "fetched_at": "2026-12-09T00:40:27.662862+00:00",
+      "fetched_at": "2026-12-09T14:43:12.418661+00:00",
       "source": "network"
     },
     {
       "name": "element_86",
-      "fetched_at": "2026-12-09T00:40:27.809260+00:00",
+      "fetched_at": "2026-12-09T14:43:12.427053+00:00",
       "source": "network"
     },
     {
       "name": "element_87",
-      "fetched_at": "2026-12-09T00:40:27.963290+00:00",
+      "fetched_at": "2026-12-09T14:43:12.434445+00:00",
       "source": "network"
     },
     {
       "name": "element_95",
-      "fetched_at": "2026-12-09T00:40:28.107378+00:00",
+      "fetched_at": "2026-12-09T14:43:12.442261+00:00",
       "source": "network"
     },
     {
       "name": "element_109",
-      "fetched_at": "2026-12-09T00:40:28.112075+00:00",
+      "fetched_at": "2026-12-09T14:43:12.451694+00:00",
       "source": "network"
     },
     {
       "name": "element_112",
-      "fetched_at": "2026-12-09T00:40:28.119918+00:00",
+      "fetched_at": "2026-12-09T14:43:12.460178+00:00",
       "source": "network"
     },
     {
       "name": "element_115",
-      "fetched_at": "2026-12-09T00:40:28.124995+00:00",
+      "fetched_at": "2026-12-09T14:43:12.468534+00:00",
       "source": "network"
     },
     {
       "name": "element_124",
-      "fetched_at": "2026-12-09T00:40:28.130567+00:00",
+      "fetched_at": "2026-12-09T14:43:12.476281+00:00",
       "source": "network"
     },
     {
       "name": "element_159",
-      "fetched_at": "2026-12-09T00:40:28.135455+00:00",
+      "fetched_at": "2026-12-09T14:43:12.484609+00:00",
       "source": "network"
     },
     {
       "name": "element_170",
-      "fetched_at": "2026-12-09T00:40:28.284627+00:00",
+      "fetched_at": "2026-12-09T14:43:12.493326+00:00",
       "source": "network"
     },
     {
       "name": "element_173",
-      "fetched_at": "2026-12-09T00:40:28.425043+00:00",
+      "fetched_at": "2026-12-09T14:43:12.500890+00:00",
       "source": "network"
     },
     {
       "name": "element_183",
-      "fetched_at": "2026-12-09T00:40:28.565420+00:00",
+      "fetched_at": "2026-12-09T14:43:12.508844+00:00",
       "source": "network"
     },
     {
       "name": "element_194",
-      "fetched_at": "2026-12-09T00:40:28.711903+00:00",
+      "fetched_at": "2026-12-09T14:43:12.518025+00:00",
       "source": "network"
     },
     {
       "name": "element_211",
-      "fetched_at": "2026-12-09T00:40:28.857588+00:00",
+      "fetched_at": "2026-12-09T14:43:12.526386+00:00",
       "source": "network"
     },
     {
       "name": "element_222",
-      "fetched_at": "2026-12-09T00:40:28.998960+00:00",
+      "fetched_at": "2026-12-09T14:43:12.535072+00:00",
       "source": "network"
     },
     {
       "name": "element_223",
-      "fetched_at": "2026-12-09T00:40:29.144890+00:00",
+      "fetched_at": "2026-12-09T14:43:12.543297+00:00",
       "source": "network"
     },
     {
       "name": "element_249",
-      "fetched_at": "2026-12-09T00:40:29.154237+00:00",
+      "fetched_at": "2026-12-09T14:43:12.551586+00:00",
       "source": "network"
     },
     {
       "name": "element_271",
-      "fetched_at": "2026-12-09T00:40:29.296817+00:00",
+      "fetched_at": "2026-12-09T14:43:12.559436+00:00",
       "source": "network"
     },
     {
       "name": "element_279",
-      "fetched_at": "2026-12-09T00:40:29.448269+00:00",
+      "fetched_at": "2026-12-09T14:43:12.567231+00:00",
       "source": "network"
     },
     {
       "name": "element_286",
-      "fetched_at": "2026-12-09T00:40:29.453203+00:00",
+      "fetched_at": "2026-12-09T14:43:12.577032+00:00",
       "source": "network"
     },
     {
       "name": "element_295",
-      "fetched_at": "2026-12-09T00:40:29.604537+00:00",
+      "fetched_at": "2026-12-09T14:43:12.584491+00:00",
       "source": "network"
     },
     {
       "name": "element_300",
-      "fetched_at": "2026-12-09T00:40:29.748806+00:00",
+      "fetched_at": "2026-12-09T14:43:12.979197+00:00",
       "source": "network"
     },
     {
       "name": "element_305",
-      "fetched_at": "2026-12-09T00:40:29.889057+00:00",
+      "fetched_at": "2026-12-09T14:43:12.987470+00:00",
       "source": "network"
     },
     {
       "name": "element_339",
-      "fetched_at": "2026-12-09T00:40:30.032407+00:00",
+      "fetched_at": "2026-12-09T14:43:12.999322+00:00",
       "source": "network"
     },
     {
       "name": "element_346",
-      "fetched_at": "2026-12-09T00:40:30.039349+00:00",
+      "fetched_at": "2026-12-09T14:43:13.007833+00:00",
       "source": "network"
     },
     {
       "name": "element_366",
-      "fetched_at": "2026-12-09T00:40:30.045066+00:00",
+      "fetched_at": "2026-12-09T14:43:13.016085+00:00",
       "source": "network"
     },
     {
       "name": "element_368",
-      "fetched_at": "2026-12-09T00:40:30.201413+00:00",
+      "fetched_at": "2026-12-09T14:43:13.028570+00:00",
       "source": "network"
     },
     {
       "name": "element_411",
-      "fetched_at": "2026-12-09T00:40:30.207689+00:00",
+      "fetched_at": "2026-12-09T14:43:13.036892+00:00",
       "source": "network"
     },
     {
       "name": "element_426",
-      "fetched_at": "2026-12-09T00:40:30.615284+00:00",
+      "fetched_at": "2026-12-09T14:43:13.045349+00:00",
       "source": "network"
     },
     {
       "name": "element_445",
-      "fetched_at": "2026-12-09T00:40:30.755681+00:00",
+      "fetched_at": "2026-12-09T14:43:13.053045+00:00",
       "source": "network"
     },
     {
       "name": "element_453",
-      "fetched_at": "2026-12-09T00:40:30.761360+00:00",
+      "fetched_at": "2026-12-09T14:43:13.060954+00:00",
       "source": "network"
     },
     {
       "name": "element_480",
-      "fetched_at": "2026-12-09T00:40:30.767071+00:00",
+      "fetched_at": "2026-12-09T14:43:13.069338+00:00",
       "source": "network"
     },
     {
       "name": "element_496",
-      "fetched_at": "2026-12-09T00:40:30.772391+00:00",
+      "fetched_at": "2026-12-09T14:43:13.077412+00:00",
       "source": "network"
     },
     {
       "name": "element_504",
-      "fetched_at": "2026-12-09T00:40:30.912631+00:00",
+      "fetched_at": "2026-12-09T14:43:13.085393+00:00",
       "source": "network"
     },
     {
       "name": "element_529",
-      "fetched_at": "2026-12-09T00:40:31.059857+00:00",
+      "fetched_at": "2026-12-09T14:43:13.094622+00:00",
       "source": "network"
     },
     {
       "name": "element_533",
-      "fetched_at": "2026-12-09T00:40:31.208472+00:00",
+      "fetched_at": "2026-12-09T14:43:13.103041+00:00",
       "source": "network"
     },
     {
       "name": "element_534",
-      "fetched_at": "2026-12-09T00:40:31.610159+00:00",
+      "fetched_at": "2026-12-09T14:43:13.111260+00:00",
       "source": "network"
     },
     {
       "name": "element_539",
-      "fetched_at": "2026-12-09T00:40:31.756467+00:00",
+      "fetched_at": "2026-12-09T14:43:13.118905+00:00",
       "source": "network"
     },
     {
       "name": "element_566",
-      "fetched_at": "2026-12-09T00:40:31.762315+00:00",
+      "fetched_at": "2026-12-09T14:43:13.128026+00:00",
       "source": "network"
     },
     {
       "name": "element_572",
-      "fetched_at": "2026-12-09T00:40:31.767296+00:00",
+      "fetched_at": "2026-12-09T14:43:13.136900+00:00",
       "source": "network"
     },
     {
       "name": "element_586",
-      "fetched_at": "2026-12-09T00:40:31.771889+00:00",
+      "fetched_at": "2026-12-09T14:43:13.144449+00:00",
       "source": "network"
     },
     {
       "name": "element_598",
-      "fetched_at": "2026-12-09T00:40:32.197513+00:00",
+      "fetched_at": "2026-12-09T14:43:13.152354+00:00",
       "source": "network"
     }
   ],
@@ -500,6 +500,6 @@
       ]
     }
   ],
-  "plan_change": "แผนหลักยังเหมือนรายงานครั้งก่อน · EP GW นี้เปลี่ยน -0.5",
+  "plan_change": "แผนหลักยังเหมือนรายงานครั้งก่อน · EP GW นี้เปลี่ยน +0.0",
   "scenarios": []
 }

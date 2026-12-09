@@ -1,27 +1,5 @@
 [
   {
-    "built_at": "2026-10-17T06:53:45.799842+00:00",
-    "fetched_at": "2026-10-17T06:53:44.394941+00:00",
-    "gw": 7,
-    "model_version": "0.3.0",
-    "moves": [
-      {
-        "out": "Greaves",
-        "in": "De Cuyper"
-      },
-      {
-        "out": "Gabriel",
-        "in": "Tarkowski"
-      },
-      {
-        "out": "Ødegaard",
-        "in": "Dewsbury-Hall"
-      }
-    ],
-    "expected_points": 63.73,
-    "headline": "พิจารณาย้าย 3 ตัว · กัปตัน Groß"
-  },
-  {
     "built_at": "2026-10-17T08:09:33.412932+00:00",
     "fetched_at": "2026-10-17T08:08:55.234495+00:00",
     "gw": 7,
@@ -1396,6 +1374,20 @@
   {
     "built_at": "2026-12-09T00:40:39.853585+00:00",
     "fetched_at": "2026-12-09T00:40:26.678318+00:00",
+    "gw": 15,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Kinsky",
+        "in": "Tzolakis"
+      }
+    ],
+    "expected_points": 59.61,
+    "headline": "ลำดับแรก: Kinsky → Tzolakis"
+  },
+  {
+    "built_at": "2026-12-09T14:43:17.945591+00:00",
+    "fetched_at": "2026-12-09T14:43:12.119149+00:00",
     "gw": 15,
     "model_version": "0.5.0",
     "moves": [
