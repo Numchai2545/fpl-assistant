@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-17T08:29:51.277905+00:00",
-    "fetched_at": "2026-10-17T08:29:43.115573+00:00",
-    "gw": 7,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Greaves",
-        "in": "Dasilva"
-      }
-    ],
-    "expected_points": 56.05,
-    "headline": "ลำดับแรก: Greaves → Dasilva"
-  },
-  {
     "built_at": "2026-10-17T17:06:49.375786+00:00",
     "fetched_at": "2026-10-17T17:06:43.088201+00:00",
     "gw": 8,
@@ -1388,6 +1374,20 @@
   {
     "built_at": "2026-12-10T16:46:43.183769+00:00",
     "fetched_at": "2026-12-10T16:46:36.469919+00:00",
+    "gw": 15,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Kinsky",
+        "in": "Tzolakis"
+      }
+    ],
+    "expected_points": 59.61,
+    "headline": "ลำดับแรก: Kinsky → Tzolakis"
+  },
+  {
+    "built_at": "2026-12-11T18:02:19.748736+00:00",
+    "fetched_at": "2026-12-11T18:02:13.344965+00:00",
     "gw": 15,
     "model_version": "0.5.0",
     "moves": [
