@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-17T17:06:49.375786+00:00",
-    "fetched_at": "2026-10-17T17:06:43.088201+00:00",
-    "gw": 8,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Tzolakis"
-      }
-    ],
-    "expected_points": 52.64,
-    "headline": "ลำดับแรก: Dubravka → Tzolakis"
-  },
-  {
     "built_at": "2026-10-18T07:12:09.601901+00:00",
     "fetched_at": "2026-10-18T07:11:57.061173+00:00",
     "gw": 8,
@@ -1398,5 +1384,19 @@
     ],
     "expected_points": 59.61,
     "headline": "ลำดับแรก: Kinsky → Tzolakis"
+  },
+  {
+    "built_at": "2026-12-12T16:50:04.896633+00:00",
+    "fetched_at": "2026-12-12T16:49:58.066191+00:00",
+    "gw": 16,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Evanilson",
+        "in": "Calvert-Lewin"
+      }
+    ],
+    "expected_points": 51.16,
+    "headline": "ลำดับแรก: Evanilson → Calvert-Lewin"
   }
 ]
