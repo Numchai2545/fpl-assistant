@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-18T17:19:44.002789+00:00",
-    "fetched_at": "2026-10-18T17:19:35.890198+00:00",
-    "gw": 8,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Verbruggen"
-      }
-    ],
-    "expected_points": 56.02,
-    "headline": "ลำดับแรก: Dubravka → Verbruggen"
-  },
-  {
     "built_at": "2026-10-19T07:43:02.126343+00:00",
     "fetched_at": "2026-10-19T07:42:49.856214+00:00",
     "gw": 8,
@@ -1397,6 +1383,20 @@
       }
     ],
     "expected_points": 59.7,
+    "headline": "ลำดับแรก: Van Hecke → Thiaw"
+  },
+  {
+    "built_at": "2026-12-14T17:16:02.173577+00:00",
+    "fetched_at": "2026-12-14T17:15:52.706713+00:00",
+    "gw": 16,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Van Hecke",
+        "in": "Thiaw"
+      }
+    ],
+    "expected_points": 61.03,
     "headline": "ลำดับแรก: Van Hecke → Thiaw"
   }
 ]
