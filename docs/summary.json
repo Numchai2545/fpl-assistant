@@ -72,9 +72,9 @@
       ]
     }
   ],
-  "built_at": "เสาร์ 19 ธ.ค. 2569, 01:50 น.",
-  "built_at_iso": "2026-12-18T18:50:42.158452+00:00",
-  "fetched_at": "2026-12-18T18:50:38.107761+00:00",
+  "built_at": "เสาร์ 19 ธ.ค. 2569, 14:48 น.",
+  "built_at_iso": "2026-12-19T07:48:34.330861+00:00",
+  "fetched_at": "2026-12-19T07:48:25.278044+00:00",
   "data_sources": [
     "network"
   ],
@@ -82,262 +82,262 @@
   "decision_sources": [
     {
       "name": "bootstrap",
-      "fetched_at": "2026-12-18T18:50:38.107761+00:00",
+      "fetched_at": "2026-12-19T07:48:25.278044+00:00",
       "source": "network"
     },
     {
       "name": "fixtures",
-      "fetched_at": "2026-12-18T18:50:38.122744+00:00",
+      "fetched_at": "2026-12-19T07:48:25.310078+00:00",
       "source": "network"
     },
     {
       "name": "entry_entry6014213",
-      "fetched_at": "2026-12-18T18:50:38.241775+00:00",
+      "fetched_at": "2026-12-19T07:48:25.465273+00:00",
       "source": "network"
     },
     {
       "name": "entry_history_entry6014213",
-      "fetched_at": "2026-12-18T18:50:38.326882+00:00",
+      "fetched_at": "2026-12-19T07:48:25.586513+00:00",
       "source": "network"
     },
     {
       "name": "entry_transfers_entry6014213",
-      "fetched_at": "2026-12-18T18:50:38.335261+00:00",
+      "fetched_at": "2026-12-19T07:48:25.707545+00:00",
       "source": "network"
     },
     {
       "name": "picks_gw15_entry6014213",
-      "fetched_at": "2026-12-18T18:50:38.340954+00:00",
+      "fetched_at": "2026-12-19T07:48:25.843856+00:00",
       "source": "network"
     },
     {
       "name": "element_15",
-      "fetched_at": "2026-12-18T18:50:38.370450+00:00",
+      "fetched_at": "2026-12-19T07:48:25.909780+00:00",
       "source": "network"
     },
     {
       "name": "element_26",
-      "fetched_at": "2026-12-18T18:50:38.375819+00:00",
+      "fetched_at": "2026-12-19T07:48:25.926692+00:00",
       "source": "network"
     },
     {
       "name": "element_52",
-      "fetched_at": "2026-12-18T18:50:38.380438+00:00",
+      "fetched_at": "2026-12-19T07:48:25.945140+00:00",
       "source": "network"
     },
     {
       "name": "element_53",
-      "fetched_at": "2026-12-18T18:50:38.386488+00:00",
+      "fetched_at": "2026-12-19T07:48:25.962067+00:00",
       "source": "network"
     },
     {
       "name": "element_60",
-      "fetched_at": "2026-12-18T18:50:38.407187+00:00",
+      "fetched_at": "2026-12-19T07:48:25.979227+00:00",
       "source": "network"
     },
     {
       "name": "element_68",
-      "fetched_at": "2026-12-18T18:50:38.413997+00:00",
+      "fetched_at": "2026-12-19T07:48:25.996643+00:00",
       "source": "network"
     },
     {
       "name": "element_79",
-      "fetched_at": "2026-12-18T18:50:38.420184+00:00",
+      "fetched_at": "2026-12-19T07:48:26.014209+00:00",
       "source": "network"
     },
     {
       "name": "element_82",
-      "fetched_at": "2026-12-18T18:50:38.425853+00:00",
+      "fetched_at": "2026-12-19T07:48:26.031562+00:00",
       "source": "network"
     },
     {
       "name": "element_86",
-      "fetched_at": "2026-12-18T18:50:38.430888+00:00",
+      "fetched_at": "2026-12-19T07:48:26.049332+00:00",
       "source": "network"
     },
     {
       "name": "element_87",
-      "fetched_at": "2026-12-18T18:50:38.437070+00:00",
+      "fetched_at": "2026-12-19T07:48:26.068449+00:00",
       "source": "network"
     },
     {
       "name": "element_88",
-      "fetched_at": "2026-12-18T18:50:38.445234+00:00",
+      "fetched_at": "2026-12-19T07:48:26.085592+00:00",
       "source": "network"
     },
     {
       "name": "element_95",
-      "fetched_at": "2026-12-18T18:50:38.533474+00:00",
+      "fetched_at": "2026-12-19T07:48:26.104372+00:00",
       "source": "network"
     },
     {
       "name": "element_105",
-      "fetched_at": "2026-12-18T18:50:38.541472+00:00",
+      "fetched_at": "2026-12-19T07:48:26.121658+00:00",
       "source": "network"
     },
     {
       "name": "element_109",
-      "fetched_at": "2026-12-18T18:50:38.546919+00:00",
+      "fetched_at": "2026-12-19T07:48:26.138891+00:00",
       "source": "network"
     },
     {
       "name": "element_112",
-      "fetched_at": "2026-12-18T18:50:38.552032+00:00",
+      "fetched_at": "2026-12-19T07:48:26.156331+00:00",
       "source": "network"
     },
     {
       "name": "element_115",
-      "fetched_at": "2026-12-18T18:50:38.557968+00:00",
+      "fetched_at": "2026-12-19T07:48:26.173564+00:00",
       "source": "network"
     },
     {
       "name": "element_124",
-      "fetched_at": "2026-12-18T18:50:38.564057+00:00",
+      "fetched_at": "2026-12-19T07:48:26.190941+00:00",
       "source": "network"
     },
     {
       "name": "element_156",
-      "fetched_at": "2026-12-18T18:50:38.568715+00:00",
+      "fetched_at": "2026-12-19T07:48:26.208186+00:00",
       "source": "network"
     },
     {
       "name": "element_166",
-      "fetched_at": "2026-12-18T18:50:38.573591+00:00",
+      "fetched_at": "2026-12-19T07:48:26.225718+00:00",
       "source": "network"
     },
     {
       "name": "element_173",
-      "fetched_at": "2026-12-18T18:50:38.578384+00:00",
+      "fetched_at": "2026-12-19T07:48:26.243138+00:00",
       "source": "network"
     },
     {
       "name": "element_183",
-      "fetched_at": "2026-12-18T18:50:38.584743+00:00",
+      "fetched_at": "2026-12-19T07:48:26.260049+00:00",
       "source": "network"
     },
     {
       "name": "element_194",
-      "fetched_at": "2026-12-18T18:50:38.589426+00:00",
+      "fetched_at": "2026-12-19T07:48:26.278167+00:00",
       "source": "network"
     },
     {
       "name": "element_211",
-      "fetched_at": "2026-12-18T18:50:38.594703+00:00",
+      "fetched_at": "2026-12-19T07:48:26.295164+00:00",
       "source": "network"
     },
     {
       "name": "element_223",
-      "fetched_at": "2026-12-18T18:50:38.600568+00:00",
+      "fetched_at": "2026-12-19T07:48:26.312217+00:00",
       "source": "network"
     },
     {
       "name": "element_249",
-      "fetched_at": "2026-12-18T18:50:38.606584+00:00",
+      "fetched_at": "2026-12-19T07:48:26.329516+00:00",
       "source": "network"
     },
     {
       "name": "element_271",
-      "fetched_at": "2026-12-18T18:50:38.618068+00:00",
+      "fetched_at": "2026-12-19T07:48:26.346567+00:00",
       "source": "network"
     },
     {
       "name": "element_279",
-      "fetched_at": "2026-12-18T18:50:38.624621+00:00",
+      "fetched_at": "2026-12-19T07:48:26.363543+00:00",
       "source": "network"
     },
     {
       "name": "element_300",
-      "fetched_at": "2026-12-18T18:50:38.628926+00:00",
+      "fetched_at": "2026-12-19T07:48:26.380373+00:00",
       "source": "network"
     },
     {
       "name": "element_305",
-      "fetched_at": "2026-12-18T18:50:38.636455+00:00",
+      "fetched_at": "2026-12-19T07:48:26.398443+00:00",
       "source": "network"
     },
     {
       "name": "element_334",
-      "fetched_at": "2026-12-18T18:50:38.643460+00:00",
+      "fetched_at": "2026-12-19T07:48:26.415433+00:00",
       "source": "network"
     },
     {
       "name": "element_346",
-      "fetched_at": "2026-12-18T18:50:38.649718+00:00",
+      "fetched_at": "2026-12-19T07:48:26.434261+00:00",
       "source": "network"
     },
     {
       "name": "element_366",
-      "fetched_at": "2026-12-18T18:50:38.656859+00:00",
+      "fetched_at": "2026-12-19T07:48:26.450405+00:00",
       "source": "network"
     },
     {
       "name": "element_385",
-      "fetched_at": "2026-12-18T18:50:38.664004+00:00",
+      "fetched_at": "2026-12-19T07:48:26.467305+00:00",
       "source": "network"
     },
     {
       "name": "element_411",
-      "fetched_at": "2026-12-18T18:50:38.672303+00:00",
+      "fetched_at": "2026-12-19T07:48:26.484713+00:00",
       "source": "network"
     },
     {
       "name": "element_426",
-      "fetched_at": "2026-12-18T18:50:38.678148+00:00",
+      "fetched_at": "2026-12-19T07:48:26.501892+00:00",
       "source": "network"
     },
     {
       "name": "element_445",
-      "fetched_at": "2026-12-18T18:50:38.684088+00:00",
+      "fetched_at": "2026-12-19T07:48:26.520232+00:00",
       "source": "network"
     },
     {
       "name": "element_449",
-      "fetched_at": "2026-12-18T18:50:38.691990+00:00",
+      "fetched_at": "2026-12-19T07:48:26.537564+00:00",
       "source": "network"
     },
     {
       "name": "element_453",
-      "fetched_at": "2026-12-18T18:50:38.698849+00:00",
+      "fetched_at": "2026-12-19T07:48:26.555159+00:00",
       "source": "network"
     },
     {
       "name": "element_480",
-      "fetched_at": "2026-12-18T18:50:38.709437+00:00",
+      "fetched_at": "2026-12-19T07:48:26.572459+00:00",
       "source": "network"
     },
     {
       "name": "element_529",
-      "fetched_at": "2026-12-18T18:50:38.716196+00:00",
+      "fetched_at": "2026-12-19T07:48:26.589753+00:00",
       "source": "network"
     },
     {
       "name": "element_534",
-      "fetched_at": "2026-12-18T18:50:38.723378+00:00",
+      "fetched_at": "2026-12-19T07:48:26.606997+00:00",
       "source": "network"
     },
     {
       "name": "element_539",
-      "fetched_at": "2026-12-18T18:50:38.733262+00:00",
+      "fetched_at": "2026-12-19T07:48:26.625454+00:00",
       "source": "network"
     },
     {
       "name": "element_553",
-      "fetched_at": "2026-12-18T18:50:38.739333+00:00",
+      "fetched_at": "2026-12-19T07:48:26.642671+00:00",
       "source": "network"
     },
     {
       "name": "element_572",
-      "fetched_at": "2026-12-18T18:50:38.756457+00:00",
+      "fetched_at": "2026-12-19T07:48:26.659551+00:00",
       "source": "network"
     },
     {
       "name": "element_586",
-      "fetched_at": "2026-12-18T18:50:38.762875+00:00",
+      "fetched_at": "2026-12-19T07:48:26.677478+00:00",
       "source": "network"
     },
     {
       "name": "element_598",
-      "fetched_at": "2026-12-18T18:50:38.770352+00:00",
+      "fetched_at": "2026-12-19T07:48:26.694665+00:00",
       "source": "network"
     }
   ],

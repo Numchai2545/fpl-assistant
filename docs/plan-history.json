@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-22T18:29:59.645964+00:00",
-    "fetched_at": "2026-10-22T18:29:54.962432+00:00",
-    "gw": 8,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Verbruggen"
-      }
-    ],
-    "expected_points": 56.51,
-    "headline": "ลำดับแรก: Dubravka → Verbruggen"
-  },
-  {
     "built_at": "2026-10-23T07:25:35.984893+00:00",
     "fetched_at": "2026-10-23T07:25:31.166778+00:00",
     "gw": 8,
@@ -1388,6 +1374,20 @@
   {
     "built_at": "2026-12-18T18:50:42.158452+00:00",
     "fetched_at": "2026-12-18T18:50:38.107761+00:00",
+    "gw": 16,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Van Hecke",
+        "in": "Mendy"
+      }
+    ],
+    "expected_points": 61.82,
+    "headline": "ลำดับแรก: Van Hecke → Mendy"
+  },
+  {
+    "built_at": "2026-12-19T07:48:34.330861+00:00",
+    "fetched_at": "2026-12-19T07:48:25.278044+00:00",
     "gw": 16,
     "model_version": "0.5.0",
     "moves": [
