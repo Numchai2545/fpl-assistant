@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-23T18:16:48.721167+00:00",
-    "fetched_at": "2026-10-23T18:16:43.011950+00:00",
-    "gw": 9,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Tzolakis"
-      }
-    ],
-    "expected_points": 43.54,
-    "headline": "ลำดับแรก: Dubravka → Tzolakis"
-  },
-  {
     "built_at": "2026-10-24T07:15:07.740823+00:00",
     "fetched_at": "2026-10-24T07:14:59.801261+00:00",
     "gw": 9,
@@ -1398,5 +1384,19 @@
     ],
     "expected_points": 56.77,
     "headline": "ลำดับแรก: Van Hecke → Mendy"
+  },
+  {
+    "built_at": "2026-12-20T07:59:03.592625+00:00",
+    "fetched_at": "2026-12-20T07:58:55.350645+00:00",
+    "gw": 17,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Evanilson",
+        "in": "Calvert-Lewin"
+      }
+    ],
+    "expected_points": 57.45,
+    "headline": "ลำดับแรก: Evanilson → Calvert-Lewin"
   }
 ]
