@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-24T07:15:07.740823+00:00",
-    "fetched_at": "2026-10-24T07:14:59.801261+00:00",
-    "gw": 9,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Tzolakis"
-      }
-    ],
-    "expected_points": 43.53,
-    "headline": "ลำดับแรก: Dubravka → Tzolakis"
-  },
-  {
     "built_at": "2026-10-24T17:25:03.168214+00:00",
     "fetched_at": "2026-10-24T17:24:56.720725+00:00",
     "gw": 9,
@@ -1398,5 +1384,19 @@
     ],
     "expected_points": 57.45,
     "headline": "ลำดับแรก: Evanilson → Calvert-Lewin"
+  },
+  {
+    "built_at": "2026-12-20T18:17:41.012857+00:00",
+    "fetched_at": "2026-12-20T18:17:33.560844+00:00",
+    "gw": 17,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Davis",
+        "in": "O'Shea"
+      }
+    ],
+    "expected_points": 61.87,
+    "headline": "ลำดับแรก: Davis → O'Shea"
   }
 ]
