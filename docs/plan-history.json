@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-24T17:25:03.168214+00:00",
-    "fetched_at": "2026-10-24T17:24:56.720725+00:00",
-    "gw": 9,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Suzuki"
-      }
-    ],
-    "expected_points": 48.35,
-    "headline": "ลำดับแรก: Dubravka → Suzuki"
-  },
-  {
     "built_at": "2026-10-25T07:33:09.141865+00:00",
     "fetched_at": "2026-10-25T07:33:00.129941+00:00",
     "gw": 9,
@@ -1397,6 +1383,20 @@
       }
     ],
     "expected_points": 61.87,
+    "headline": "ลำดับแรก: Davis → O'Shea"
+  },
+  {
+    "built_at": "2026-12-21T08:47:27.550866+00:00",
+    "fetched_at": "2026-12-21T08:47:21.200120+00:00",
+    "gw": 17,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Davis",
+        "in": "O'Shea"
+      }
+    ],
+    "expected_points": 62.01,
     "headline": "ลำดับแรก: Davis → O'Shea"
   }
 ]
