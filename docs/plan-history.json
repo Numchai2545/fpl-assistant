@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-27T07:45:24.098139+00:00",
-    "fetched_at": "2026-10-27T07:45:18.175423+00:00",
-    "gw": 9,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Trafford"
-      }
-    ],
-    "expected_points": 50.82,
-    "headline": "ลำดับแรก: Dubravka → Trafford"
-  },
-  {
     "built_at": "2026-10-27T19:25:47.293245+00:00",
     "fetched_at": "2026-10-27T19:25:40.049319+00:00",
     "gw": 9,
@@ -1397,6 +1383,20 @@
       }
     ],
     "expected_points": 61.96,
+    "headline": "ลำดับแรก: Evanilson → Calvert-Lewin"
+  },
+  {
+    "built_at": "2026-12-22T20:24:03.112715+00:00",
+    "fetched_at": "2026-12-22T20:23:56.884805+00:00",
+    "gw": 17,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Evanilson",
+        "in": "Calvert-Lewin"
+      }
+    ],
+    "expected_points": 61.46,
     "headline": "ลำดับแรก: Evanilson → Calvert-Lewin"
   }
 ]
