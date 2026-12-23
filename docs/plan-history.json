@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-28T08:23:13.072554+00:00",
-    "fetched_at": "2026-10-28T08:23:03.864832+00:00",
-    "gw": 9,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "João Pedro",
-        "in": "Evanilson"
-      }
-    ],
-    "expected_points": 50.62,
-    "headline": "ลำดับแรก: João Pedro → Evanilson"
-  },
-  {
     "built_at": "2026-10-28T19:31:49.791025+00:00",
     "fetched_at": "2026-10-28T19:31:40.682420+00:00",
     "gw": 9,
@@ -1388,6 +1374,20 @@
   {
     "built_at": "2026-12-23T08:43:17.012331+00:00",
     "fetched_at": "2026-12-23T08:43:06.913875+00:00",
+    "gw": 17,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Evanilson",
+        "in": "Calvert-Lewin"
+      }
+    ],
+    "expected_points": 61.46,
+    "headline": "ลำดับแรก: Evanilson → Calvert-Lewin"
+  },
+  {
+    "built_at": "2026-12-23T19:55:37.121119+00:00",
+    "fetched_at": "2026-12-23T19:55:30.748797+00:00",
     "gw": 17,
     "model_version": "0.5.0",
     "moves": [
