@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-30T08:33:40.031697+00:00",
-    "fetched_at": "2026-10-30T08:33:30.322513+00:00",
-    "gw": 9,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "João Pedro",
-        "in": "Evanilson"
-      }
-    ],
-    "expected_points": 50.41,
-    "headline": "ลำดับแรก: João Pedro → Evanilson"
-  },
-  {
     "built_at": "2026-10-30T19:18:29.408153+00:00",
     "fetched_at": "2026-10-30T19:18:20.873613+00:00",
     "gw": 9,
@@ -1397,6 +1383,20 @@
       }
     ],
     "expected_points": 61.65,
+    "headline": "ลำดับแรก: Van Hecke → Hume"
+  },
+  {
+    "built_at": "2026-12-28T23:47:15.352854+00:00",
+    "fetched_at": "2026-12-28T23:47:10.444133+00:00",
+    "gw": 18,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Van Hecke",
+        "in": "Hume"
+      }
+    ],
+    "expected_points": 61.75,
     "headline": "ลำดับแรก: Van Hecke → Hume"
   }
 ]
