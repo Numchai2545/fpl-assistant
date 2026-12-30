@@ -12,15 +12,15 @@
     }
   ],
   "alerts": [],
-  "expected_points": 56.19,
+  "expected_points": 57.57,
   "site_url": "https://Numchai2545.github.io/fpl-assistant",
   "candidates": [
     {
       "rank": 1,
       "name": "Gomez",
       "price": 5.1,
-      "ep": 22.43,
-      "gain": 6.57,
+      "ep": 22.42,
+      "gain": 6.58,
       "fixtures": [
         "GW19 MUN (H) [2]",
         "GW20 BOU (H) [3]",
@@ -33,8 +33,8 @@
       "rank": 2,
       "name": "Dewsbury-Hall",
       "price": 6.6,
-      "ep": 19.89,
-      "gain": 4.03,
+      "ep": 20.58,
+      "gain": 4.74,
       "fixtures": [
         "GW19 LEE (A) [4]",
         "GW20 AVL (H) [3]",
@@ -47,8 +47,8 @@
       "rank": 3,
       "name": "Anderson",
       "price": 6.2,
-      "ep": 19.75,
-      "gain": 3.89,
+      "ep": 19.99,
+      "gain": 4.15,
       "fixtures": [
         "GW19 TOT (H) [3]",
         "GW20 LEE (A) [4]",
@@ -61,8 +61,8 @@
       "rank": 4,
       "name": "Rudoni",
       "price": 5.0,
-      "ep": 18.36,
-      "gain": 2.5,
+      "ep": 18.34,
+      "gain": 2.49,
       "fixtures": [
         "GW19 LIV (A) [4]",
         "GW20 IPS (A) [2]",
@@ -72,9 +72,9 @@
       ]
     }
   ],
-  "built_at": "พุธ 30 ธ.ค. 2569, 04:10 น.",
-  "built_at_iso": "2026-12-29T21:10:45.004674+00:00",
-  "fetched_at": "2026-12-29T21:10:36.242751+00:00",
+  "built_at": "พุธ 30 ธ.ค. 2569, 16:15 น.",
+  "built_at_iso": "2026-12-30T09:15:08.710289+00:00",
+  "fetched_at": "2026-12-30T09:15:02.305049+00:00",
   "data_sources": [
     "network"
   ],
@@ -82,262 +82,262 @@
   "decision_sources": [
     {
       "name": "bootstrap",
-      "fetched_at": "2026-12-29T21:10:36.242751+00:00",
+      "fetched_at": "2026-12-30T09:15:02.305049+00:00",
       "source": "network"
     },
     {
       "name": "fixtures",
-      "fetched_at": "2026-12-29T21:10:36.268057+00:00",
+      "fetched_at": "2026-12-30T09:15:02.329197+00:00",
       "source": "network"
     },
     {
       "name": "entry_entry6014213",
-      "fetched_at": "2026-12-29T21:10:36.445054+00:00",
+      "fetched_at": "2026-12-30T09:15:02.501137+00:00",
       "source": "network"
     },
     {
       "name": "entry_history_entry6014213",
-      "fetched_at": "2026-12-29T21:10:36.552702+00:00",
+      "fetched_at": "2026-12-30T09:15:02.658873+00:00",
       "source": "network"
     },
     {
       "name": "entry_transfers_entry6014213",
-      "fetched_at": "2026-12-29T21:10:36.652236+00:00",
+      "fetched_at": "2026-12-30T09:15:02.796719+00:00",
       "source": "network"
     },
     {
       "name": "picks_gw18_entry6014213",
-      "fetched_at": "2026-12-29T21:10:36.738591+00:00",
+      "fetched_at": "2026-12-30T09:15:02.935200+00:00",
       "source": "network"
     },
     {
       "name": "element_15",
-      "fetched_at": "2026-12-29T21:10:36.791668+00:00",
+      "fetched_at": "2026-12-30T09:15:02.982134+00:00",
       "source": "network"
     },
     {
       "name": "element_26",
-      "fetched_at": "2026-12-29T21:10:36.809726+00:00",
+      "fetched_at": "2026-12-30T09:15:02.992953+00:00",
       "source": "network"
     },
     {
       "name": "element_52",
-      "fetched_at": "2026-12-29T21:10:36.814722+00:00",
+      "fetched_at": "2026-12-30T09:15:03.003355+00:00",
       "source": "network"
     },
     {
       "name": "element_53",
-      "fetched_at": "2026-12-29T21:10:36.818955+00:00",
+      "fetched_at": "2026-12-30T09:15:03.014118+00:00",
       "source": "network"
     },
     {
       "name": "element_60",
-      "fetched_at": "2026-12-29T21:10:36.824593+00:00",
+      "fetched_at": "2026-12-30T09:15:03.024704+00:00",
       "source": "network"
     },
     {
       "name": "element_68",
-      "fetched_at": "2026-12-29T21:10:36.830349+00:00",
+      "fetched_at": "2026-12-30T09:15:03.035387+00:00",
       "source": "network"
     },
     {
       "name": "element_95",
-      "fetched_at": "2026-12-29T21:10:36.836500+00:00",
+      "fetched_at": "2026-12-30T09:15:03.180269+00:00",
       "source": "network"
     },
     {
       "name": "element_109",
-      "fetched_at": "2026-12-29T21:10:36.844091+00:00",
+      "fetched_at": "2026-12-30T09:15:03.190937+00:00",
       "source": "network"
     },
     {
       "name": "element_112",
-      "fetched_at": "2026-12-29T21:10:36.848776+00:00",
+      "fetched_at": "2026-12-30T09:15:03.201773+00:00",
       "source": "network"
     },
     {
       "name": "element_113",
-      "fetched_at": "2026-12-29T21:10:36.855959+00:00",
+      "fetched_at": "2026-12-30T09:15:03.212815+00:00",
       "source": "network"
     },
     {
       "name": "element_115",
-      "fetched_at": "2026-12-29T21:10:36.861120+00:00",
+      "fetched_at": "2026-12-30T09:15:03.223499+00:00",
       "source": "network"
     },
     {
       "name": "element_123",
-      "fetched_at": "2026-12-29T21:10:36.869495+00:00",
+      "fetched_at": "2026-12-30T09:15:03.234242+00:00",
       "source": "network"
     },
     {
       "name": "element_124",
-      "fetched_at": "2026-12-29T21:10:36.875559+00:00",
+      "fetched_at": "2026-12-30T09:15:03.244800+00:00",
       "source": "network"
     },
     {
       "name": "element_127",
-      "fetched_at": "2026-12-29T21:10:36.880923+00:00",
+      "fetched_at": "2026-12-30T09:15:03.255253+00:00",
       "source": "network"
     },
     {
       "name": "element_138",
-      "fetched_at": "2026-12-29T21:10:36.886943+00:00",
+      "fetched_at": "2026-12-30T09:15:03.266037+00:00",
       "source": "network"
     },
     {
       "name": "element_156",
-      "fetched_at": "2026-12-29T21:10:36.891662+00:00",
+      "fetched_at": "2026-12-30T09:15:03.276892+00:00",
       "source": "network"
     },
     {
       "name": "element_159",
-      "fetched_at": "2026-12-29T21:10:36.896072+00:00",
+      "fetched_at": "2026-12-30T09:15:03.287895+00:00",
       "source": "network"
     },
     {
       "name": "element_165",
-      "fetched_at": "2026-12-29T21:10:36.901926+00:00",
+      "fetched_at": "2026-12-30T09:15:03.298429+00:00",
       "source": "network"
     },
     {
       "name": "element_166",
-      "fetched_at": "2026-12-29T21:10:36.906855+00:00",
+      "fetched_at": "2026-12-30T09:15:03.309185+00:00",
       "source": "network"
     },
     {
       "name": "element_167",
-      "fetched_at": "2026-12-29T21:10:36.912156+00:00",
+      "fetched_at": "2026-12-30T09:15:03.320398+00:00",
       "source": "network"
     },
     {
       "name": "element_173",
-      "fetched_at": "2026-12-29T21:10:36.917813+00:00",
+      "fetched_at": "2026-12-30T09:15:03.330859+00:00",
       "source": "network"
     },
     {
       "name": "element_194",
-      "fetched_at": "2026-12-29T21:10:36.922837+00:00",
+      "fetched_at": "2026-12-30T09:15:03.341106+00:00",
       "source": "network"
     },
     {
       "name": "element_211",
-      "fetched_at": "2026-12-29T21:10:36.937671+00:00",
+      "fetched_at": "2026-12-30T09:15:03.479656+00:00",
       "source": "network"
     },
     {
       "name": "element_249",
-      "fetched_at": "2026-12-29T21:10:36.942611+00:00",
+      "fetched_at": "2026-12-30T09:15:03.490612+00:00",
       "source": "network"
     },
     {
       "name": "element_279",
-      "fetched_at": "2026-12-29T21:10:36.952034+00:00",
+      "fetched_at": "2026-12-30T09:15:03.501551+00:00",
       "source": "network"
     },
     {
       "name": "element_300",
-      "fetched_at": "2026-12-29T21:10:36.956223+00:00",
+      "fetched_at": "2026-12-30T09:15:03.512082+00:00",
       "source": "network"
     },
     {
       "name": "element_305",
-      "fetched_at": "2026-12-29T21:10:36.960214+00:00",
+      "fetched_at": "2026-12-30T09:15:03.522441+00:00",
       "source": "network"
     },
     {
       "name": "element_330",
-      "fetched_at": "2026-12-29T21:10:36.970937+00:00",
+      "fetched_at": "2026-12-30T09:15:03.533052+00:00",
       "source": "network"
     },
     {
       "name": "element_332",
-      "fetched_at": "2026-12-29T21:10:36.975472+00:00",
+      "fetched_at": "2026-12-30T09:15:03.543790+00:00",
       "source": "network"
     },
     {
       "name": "element_334",
-      "fetched_at": "2026-12-29T21:10:36.980789+00:00",
+      "fetched_at": "2026-12-30T09:15:03.554166+00:00",
       "source": "network"
     },
     {
       "name": "element_346",
-      "fetched_at": "2026-12-29T21:10:36.987109+00:00",
+      "fetched_at": "2026-12-30T09:15:03.565445+00:00",
       "source": "network"
     },
     {
       "name": "element_366",
-      "fetched_at": "2026-12-29T21:10:36.992669+00:00",
+      "fetched_at": "2026-12-30T09:15:03.575877+00:00",
       "source": "network"
     },
     {
       "name": "element_385",
-      "fetched_at": "2026-12-29T21:10:36.997249+00:00",
+      "fetched_at": "2026-12-30T09:15:03.586368+00:00",
       "source": "network"
     },
     {
       "name": "element_411",
-      "fetched_at": "2026-12-29T21:10:37.003252+00:00",
+      "fetched_at": "2026-12-30T09:15:03.596068+00:00",
       "source": "network"
     },
     {
       "name": "element_426",
-      "fetched_at": "2026-12-29T21:10:37.008682+00:00",
+      "fetched_at": "2026-12-30T09:15:03.606643+00:00",
       "source": "network"
     },
     {
       "name": "element_453",
-      "fetched_at": "2026-12-29T21:10:37.018419+00:00",
+      "fetched_at": "2026-12-30T09:15:03.617151+00:00",
       "source": "network"
     },
     {
       "name": "element_496",
-      "fetched_at": "2026-12-29T21:10:37.029671+00:00",
+      "fetched_at": "2026-12-30T09:15:03.627435+00:00",
       "source": "network"
     },
     {
       "name": "element_504",
-      "fetched_at": "2026-12-29T21:10:37.035888+00:00",
+      "fetched_at": "2026-12-30T09:15:03.637863+00:00",
       "source": "network"
     },
     {
       "name": "element_533",
-      "fetched_at": "2026-12-29T21:10:37.042773+00:00",
+      "fetched_at": "2026-12-30T09:15:03.651832+00:00",
       "source": "network"
     },
     {
       "name": "element_534",
-      "fetched_at": "2026-12-29T21:10:37.047130+00:00",
+      "fetched_at": "2026-12-30T09:15:03.662280+00:00",
       "source": "network"
     },
     {
       "name": "element_539",
-      "fetched_at": "2026-12-29T21:10:37.051511+00:00",
+      "fetched_at": "2026-12-30T09:15:03.673107+00:00",
       "source": "network"
     },
     {
       "name": "element_572",
-      "fetched_at": "2026-12-29T21:10:37.056291+00:00",
+      "fetched_at": "2026-12-30T09:15:03.683388+00:00",
       "source": "network"
     },
     {
       "name": "element_597",
-      "fetched_at": "2026-12-29T21:10:37.061385+00:00",
+      "fetched_at": "2026-12-30T09:15:03.694711+00:00",
       "source": "network"
     },
     {
       "name": "element_598",
-      "fetched_at": "2026-12-29T21:10:37.067153+00:00",
+      "fetched_at": "2026-12-30T09:15:03.705520+00:00",
       "source": "network"
     },
     {
       "name": "element_634",
-      "fetched_at": "2026-12-29T21:10:37.072263+00:00",
+      "fetched_at": "2026-12-30T09:15:03.716103+00:00",
       "source": "network"
     },
     {
       "name": "element_647",
-      "fetched_at": "2026-12-29T21:10:37.082807+00:00",
+      "fetched_at": "2026-12-30T09:15:03.853383+00:00",
       "source": "network"
     }
   ],
@@ -355,12 +355,12 @@
       "in_team": "BHA",
       "sell_price": 6.7,
       "buy_price": 5.1,
-      "out_ep": 15.859316702853883,
-      "in_ep": 22.431132283356117,
-      "gain": 6.571815580502234,
-      "net_gain": 6.571815580502234,
+      "out_ep": 15.843408982862718,
+      "in_ep": 22.418723433565493,
+      "gain": 6.575314450702775,
+      "net_gain": 6.575314450702775,
       "bank_after": 1.6,
-      "cumulative_gain": 6.571815580502234,
+      "cumulative_gain": 6.575314450702775,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -391,7 +391,7 @@
       "gain": 8.960131218459377,
       "net_gain": 8.960131218459377,
       "bank_after": 0.2,
-      "cumulative_gain": 15.531946798961611,
+      "cumulative_gain": 15.535445669162153,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -418,11 +418,11 @@
       "sell_price": 4.4,
       "buy_price": 4.5,
       "out_ep": 11.819444390442861,
-      "in_ep": 17.529538768193625,
-      "gain": 5.710094377750764,
-      "net_gain": 5.710094377750764,
+      "in_ep": 17.6716558386918,
+      "gain": 5.852211448248941,
+      "net_gain": 5.852211448248941,
       "bank_after": 0.1,
-      "cumulative_gain": 21.242041176712377,
+      "cumulative_gain": 21.387657117411095,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -446,14 +446,14 @@
       "position": "MID",
       "out_team": "LIV",
       "in_team": "NFO",
-      "sell_price": 7.9,
+      "sell_price": 7.8,
       "buy_price": 7.9,
-      "out_ep": 16.41502378193171,
-      "in_ep": 21.793133369809198,
-      "gain": 5.378109587877489,
-      "net_gain": 5.378109587877489,
-      "bank_after": 0.1,
-      "cumulative_gain": 26.620150764589866,
+      "out_ep": 16.400089386687913,
+      "in_ep": 21.76910824028321,
+      "gain": 5.369018853595296,
+      "net_gain": 5.369018853595296,
+      "bank_after": -0.0,
+      "cumulative_gain": 26.75667597100639,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -479,12 +479,12 @@
       "in_team": "LEE",
       "sell_price": 5.0,
       "buy_price": 4.5,
-      "out_ep": 15.24550659176547,
-      "in_ep": 19.401914878434848,
-      "gain": 4.156408286669379,
-      "net_gain": 0.15640828666937878,
-      "bank_after": 0.6,
-      "cumulative_gain": 26.776559051259245,
+      "out_ep": 15.420752581746283,
+      "in_ep": 19.337323384316907,
+      "gain": 3.9165708025706234,
+      "net_gain": -0.0834291974293766,
+      "bank_after": 0.5,
+      "cumulative_gain": 26.673246773577013,
       "hit_cost": 4,
       "paid": true,
       "worth_considering": false,
@@ -500,6 +500,6 @@
       ]
     }
   ],
-  "plan_change": "แผนหลักเปลี่ยนจาก “ลำดับแรก: Van Hecke → Hume” หลังดึงข้อมูลและคำนวณ scenario ใหม่",
+  "plan_change": "แผนหลักยังเหมือนรายงานครั้งก่อน · EP GW นี้เปลี่ยน +1.4",
   "scenarios": []
 }

@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-10-31T18:29:54.759467+00:00",
-    "fetched_at": "2026-10-31T18:29:46.401351+00:00",
-    "gw": 10,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Verbruggen"
-      }
-    ],
-    "expected_points": 51.97,
-    "headline": "ลำดับแรก: Dubravka → Verbruggen"
-  },
-  {
     "built_at": "2026-11-01T09:09:27.129528+00:00",
     "fetched_at": "2026-11-01T09:09:17.532178+00:00",
     "gw": 10,
@@ -1397,6 +1383,20 @@
       }
     ],
     "expected_points": 56.19,
+    "headline": "ลำดับแรก: Tavernier → Gomez"
+  },
+  {
+    "built_at": "2026-12-30T09:15:08.710289+00:00",
+    "fetched_at": "2026-12-30T09:15:02.305049+00:00",
+    "gw": 19,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Tavernier",
+        "in": "Gomez"
+      }
+    ],
+    "expected_points": 57.57,
     "headline": "ลำดับแรก: Tavernier → Gomez"
   }
 ]
