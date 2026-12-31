@@ -1,19 +1,5 @@
 [
   {
-    "built_at": "2026-11-01T18:53:17.592468+00:00",
-    "fetched_at": "2026-11-01T18:53:13.092571+00:00",
-    "gw": 10,
-    "model_version": "0.5.0",
-    "moves": [
-      {
-        "out": "Dubravka",
-        "in": "Verbruggen"
-      }
-    ],
-    "expected_points": 53.39,
-    "headline": "ลำดับแรก: Dubravka → Verbruggen"
-  },
-  {
     "built_at": "2026-11-02T09:24:30.354791+00:00",
     "fetched_at": "2026-11-02T09:24:23.987604+00:00",
     "gw": 10,
@@ -1397,6 +1383,20 @@
       }
     ],
     "expected_points": 59.28,
+    "headline": "ลำดับแรก: Hill → Vuskovic"
+  },
+  {
+    "built_at": "2026-12-31T09:19:17.890458+00:00",
+    "fetched_at": "2026-12-31T09:19:10.762214+00:00",
+    "gw": 19,
+    "model_version": "0.5.0",
+    "moves": [
+      {
+        "out": "Hill",
+        "in": "Vuskovic"
+      }
+    ],
+    "expected_points": 62.01,
     "headline": "ลำดับแรก: Hill → Vuskovic"
   }
 ]
