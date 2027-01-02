@@ -2,35 +2,63 @@
   "gw": 20,
   "deadline": "2027-01-05T18:00:00+00:00",
   "deadline_local": "พุธ 6 ม.ค. 2570, 01:00 น.",
-  "headline": "ลำดับแรก: Hill → Branthwaite",
-  "detail": "เพิ่มสุทธิ +8.1 EP ใน 5 นัด (เกณฑ์ +3.0)",
+  "headline": "ลำดับแรก: Hill → Muharemović",
+  "detail": "เพิ่มสุทธิ +8.9 EP ใน 5 นัด (เกณฑ์ +3.0)",
   "captain": "Calvert-Lewin",
   "moves": [
     {
       "out": "Hill",
-      "in": "Branthwaite"
+      "in": "Muharemović"
     }
   ],
   "alerts": [],
-  "expected_points": 50.17,
+  "expected_points": 51.14,
   "site_url": "https://Numchai2545.github.io/fpl-assistant",
   "candidates": [
     {
       "rank": 1,
-      "name": "Branthwaite",
-      "price": 5.5,
-      "ep": 19.29,
-      "gain": 8.07,
+      "name": "Muharemović",
+      "price": 5.6,
+      "ep": 20.15,
+      "gain": 8.94,
       "fixtures": [
-        "GW20 AVL (H) [3]",
-        "GW21 COV (A) [2]",
-        "GW22 BRE (H) [3]",
-        "GW23 LIV (A) [4]",
-        "GW24 NEW (H) [3]"
+        "GW20 MCI (H) [4]",
+        "GW21 TOT (A) [3]",
+        "GW22 CHE (H) [3]",
+        "GW23 COV (A) [2]",
+        "GW24 BOU (H) [3]"
       ]
     },
     {
       "rank": 2,
+      "name": "Elvedi",
+      "price": 4.6,
+      "ep": 19.37,
+      "gain": 8.15,
+      "fixtures": [
+        "GW20 MCI (H) [4]",
+        "GW21 TOT (A) [3]",
+        "GW22 CHE (H) [3]",
+        "GW23 COV (A) [2]",
+        "GW24 BOU (H) [3]"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Bogle",
+      "price": 5.0,
+      "ep": 19.19,
+      "gain": 7.97,
+      "fixtures": [
+        "GW20 MCI (H) [4]",
+        "GW21 TOT (A) [3]",
+        "GW22 CHE (H) [3]",
+        "GW23 COV (A) [2]",
+        "GW24 BOU (H) [3]"
+      ]
+    },
+    {
+      "rank": 4,
       "name": "Hall",
       "price": 5.3,
       "ep": 18.22,
@@ -42,39 +70,11 @@
         "GW23 BHA (H) [4]",
         "GW24 EVE (A) [3]"
       ]
-    },
-    {
-      "rank": 3,
-      "name": "Muharemović",
-      "price": 5.6,
-      "ep": 18.05,
-      "gain": 6.84,
-      "fixtures": [
-        "GW20 MCI (H) [4]",
-        "GW21 TOT (A) [3]",
-        "GW22 CHE (H) [3]",
-        "GW23 COV (A) [2]",
-        "GW24 BOU (H) [3]"
-      ]
-    },
-    {
-      "rank": 4,
-      "name": "Richards",
-      "price": 4.8,
-      "ep": 17.63,
-      "gain": 6.42,
-      "fixtures": [
-        "GW20 CHE (H) [3]",
-        "GW21 LIV (A) [4]",
-        "GW22 TOT (H) [3]",
-        "GW23 HUL (A) [3]",
-        "GW24 COV (H) [2]"
-      ]
     }
   ],
-  "built_at": "เสาร์ 2 ม.ค. 2570, 04:18 น.",
-  "built_at_iso": "2027-01-01T21:18:21.138298+00:00",
-  "fetched_at": "2027-01-01T21:18:12.033543+00:00",
+  "built_at": "เสาร์ 2 ม.ค. 2570, 16:01 น.",
+  "built_at_iso": "2027-01-02T09:01:40.730452+00:00",
+  "fetched_at": "2027-01-02T09:01:32.195549+00:00",
   "data_sources": [
     "network"
   ],
@@ -82,262 +82,262 @@
   "decision_sources": [
     {
       "name": "bootstrap",
-      "fetched_at": "2027-01-01T21:18:12.033543+00:00",
+      "fetched_at": "2027-01-02T09:01:32.195549+00:00",
       "source": "network"
     },
     {
       "name": "fixtures",
-      "fetched_at": "2027-01-01T21:18:12.069409+00:00",
+      "fetched_at": "2027-01-02T09:01:32.218674+00:00",
       "source": "network"
     },
     {
       "name": "entry_entry6014213",
-      "fetched_at": "2027-01-01T21:18:12.301574+00:00",
+      "fetched_at": "2027-01-02T09:01:32.328128+00:00",
       "source": "network"
     },
     {
       "name": "entry_history_entry6014213",
-      "fetched_at": "2027-01-01T21:18:12.444454+00:00",
+      "fetched_at": "2027-01-02T09:01:32.429742+00:00",
       "source": "network"
     },
     {
       "name": "entry_transfers_entry6014213",
-      "fetched_at": "2027-01-01T21:18:12.581163+00:00",
+      "fetched_at": "2027-01-02T09:01:32.511079+00:00",
       "source": "network"
     },
     {
       "name": "picks_gw19_entry6014213",
-      "fetched_at": "2027-01-01T21:18:12.704685+00:00",
+      "fetched_at": "2027-01-02T09:01:32.591947+00:00",
       "source": "network"
     },
     {
       "name": "element_15",
-      "fetched_at": "2027-01-01T21:18:12.770873+00:00",
+      "fetched_at": "2027-01-02T09:01:32.647023+00:00",
       "source": "network"
     },
     {
       "name": "element_26",
-      "fetched_at": "2027-01-01T21:18:12.789428+00:00",
+      "fetched_at": "2027-01-02T09:01:32.652048+00:00",
       "source": "network"
     },
     {
       "name": "element_40",
-      "fetched_at": "2027-01-01T21:18:12.808057+00:00",
-      "source": "network"
-    },
-    {
-      "name": "element_45",
-      "fetched_at": "2027-01-01T21:18:12.825789+00:00",
+      "fetched_at": "2027-01-02T09:01:32.657043+00:00",
       "source": "network"
     },
     {
       "name": "element_52",
-      "fetched_at": "2027-01-01T21:18:12.843216+00:00",
+      "fetched_at": "2027-01-02T09:01:32.661213+00:00",
       "source": "network"
     },
     {
       "name": "element_53",
-      "fetched_at": "2027-01-01T21:18:12.861254+00:00",
+      "fetched_at": "2027-01-02T09:01:32.665808+00:00",
       "source": "network"
     },
     {
       "name": "element_60",
-      "fetched_at": "2027-01-01T21:18:12.879590+00:00",
+      "fetched_at": "2027-01-02T09:01:32.671177+00:00",
       "source": "network"
     },
     {
       "name": "element_68",
-      "fetched_at": "2027-01-01T21:18:12.897407+00:00",
+      "fetched_at": "2027-01-02T09:01:32.675950+00:00",
       "source": "network"
     },
     {
       "name": "element_106",
-      "fetched_at": "2027-01-01T21:18:12.915533+00:00",
+      "fetched_at": "2027-01-02T09:01:32.682153+00:00",
       "source": "network"
     },
     {
       "name": "element_109",
-      "fetched_at": "2027-01-01T21:18:12.932839+00:00",
+      "fetched_at": "2027-01-02T09:01:32.686976+00:00",
       "source": "network"
     },
     {
       "name": "element_112",
-      "fetched_at": "2027-01-01T21:18:12.950428+00:00",
+      "fetched_at": "2027-01-02T09:01:32.691971+00:00",
       "source": "network"
     },
     {
       "name": "element_115",
-      "fetched_at": "2027-01-01T21:18:12.970092+00:00",
+      "fetched_at": "2027-01-02T09:01:32.696945+00:00",
       "source": "network"
     },
     {
       "name": "element_124",
-      "fetched_at": "2027-01-01T21:18:12.987836+00:00",
+      "fetched_at": "2027-01-02T09:01:32.701869+00:00",
       "source": "network"
     },
     {
       "name": "element_127",
-      "fetched_at": "2027-01-01T21:18:13.005131+00:00",
+      "fetched_at": "2027-01-02T09:01:32.706667+00:00",
       "source": "network"
     },
     {
       "name": "element_138",
-      "fetched_at": "2027-01-01T21:18:13.026017+00:00",
+      "fetched_at": "2027-01-02T09:01:32.711430+00:00",
       "source": "network"
     },
     {
       "name": "element_159",
-      "fetched_at": "2027-01-01T21:18:13.043642+00:00",
+      "fetched_at": "2027-01-02T09:01:32.715972+00:00",
       "source": "network"
     },
     {
       "name": "element_165",
-      "fetched_at": "2027-01-01T21:18:13.061348+00:00",
+      "fetched_at": "2027-01-02T09:01:32.720925+00:00",
       "source": "network"
     },
     {
       "name": "element_166",
-      "fetched_at": "2027-01-01T21:18:13.079468+00:00",
+      "fetched_at": "2027-01-02T09:01:32.725393+00:00",
       "source": "network"
     },
     {
       "name": "element_167",
-      "fetched_at": "2027-01-01T21:18:13.096841+00:00",
+      "fetched_at": "2027-01-02T09:01:32.729920+00:00",
       "source": "network"
     },
     {
       "name": "element_173",
-      "fetched_at": "2027-01-01T21:18:13.114538+00:00",
+      "fetched_at": "2027-01-02T09:01:32.734759+00:00",
       "source": "network"
     },
     {
       "name": "element_249",
-      "fetched_at": "2027-01-01T21:18:13.133080+00:00",
+      "fetched_at": "2027-01-02T09:01:32.739322+00:00",
       "source": "network"
     },
     {
       "name": "element_277",
-      "fetched_at": "2027-01-01T21:18:13.151081+00:00",
+      "fetched_at": "2027-01-02T09:01:32.743887+00:00",
       "source": "network"
     },
     {
       "name": "element_300",
-      "fetched_at": "2027-01-01T21:18:13.168999+00:00",
+      "fetched_at": "2027-01-02T09:01:32.748427+00:00",
       "source": "network"
     },
     {
       "name": "element_305",
-      "fetched_at": "2027-01-01T21:18:13.186030+00:00",
+      "fetched_at": "2027-01-02T09:01:32.752775+00:00",
       "source": "network"
     },
     {
       "name": "element_330",
-      "fetched_at": "2027-01-01T21:18:13.203412+00:00",
+      "fetched_at": "2027-01-02T09:01:32.757781+00:00",
       "source": "network"
     },
     {
       "name": "element_332",
-      "fetched_at": "2027-01-01T21:18:13.221512+00:00",
+      "fetched_at": "2027-01-02T09:01:32.762491+00:00",
       "source": "network"
     },
     {
       "name": "element_334",
-      "fetched_at": "2027-01-01T21:18:13.240233+00:00",
+      "fetched_at": "2027-01-02T09:01:32.766835+00:00",
+      "source": "network"
+    },
+    {
+      "name": "element_339",
+      "fetched_at": "2027-01-02T09:01:32.771865+00:00",
       "source": "network"
     },
     {
       "name": "element_346",
-      "fetched_at": "2027-01-01T21:18:13.257550+00:00",
+      "fetched_at": "2027-01-02T09:01:32.776472+00:00",
       "source": "network"
     },
     {
       "name": "element_366",
-      "fetched_at": "2027-01-01T21:18:13.275946+00:00",
+      "fetched_at": "2027-01-02T09:01:32.781337+00:00",
       "source": "network"
     },
     {
       "name": "element_368",
-      "fetched_at": "2027-01-01T21:18:13.293518+00:00",
+      "fetched_at": "2027-01-02T09:01:32.786124+00:00",
       "source": "network"
     },
     {
       "name": "element_385",
-      "fetched_at": "2027-01-01T21:18:13.310518+00:00",
+      "fetched_at": "2027-01-02T09:01:32.790576+00:00",
       "source": "network"
     },
     {
       "name": "element_411",
-      "fetched_at": "2027-01-01T21:18:13.328611+00:00",
+      "fetched_at": "2027-01-02T09:01:32.795537+00:00",
       "source": "network"
     },
     {
       "name": "element_426",
-      "fetched_at": "2027-01-01T21:18:13.346050+00:00",
+      "fetched_at": "2027-01-02T09:01:32.800228+00:00",
       "source": "network"
     },
     {
       "name": "element_429",
-      "fetched_at": "2027-01-01T21:18:13.364321+00:00",
+      "fetched_at": "2027-01-02T09:01:32.804723+00:00",
       "source": "network"
     },
     {
       "name": "element_453",
-      "fetched_at": "2027-01-01T21:18:13.381732+00:00",
+      "fetched_at": "2027-01-02T09:01:32.809711+00:00",
       "source": "network"
     },
     {
       "name": "element_504",
-      "fetched_at": "2027-01-01T21:18:13.399588+00:00",
+      "fetched_at": "2027-01-02T09:01:32.814450+00:00",
       "source": "network"
     },
     {
       "name": "element_529",
-      "fetched_at": "2027-01-01T21:18:13.416631+00:00",
+      "fetched_at": "2027-01-02T09:01:32.819018+00:00",
       "source": "network"
     },
     {
       "name": "element_533",
-      "fetched_at": "2027-01-01T21:18:13.433831+00:00",
+      "fetched_at": "2027-01-02T09:01:32.823425+00:00",
       "source": "network"
     },
     {
       "name": "element_534",
-      "fetched_at": "2027-01-01T21:18:13.451746+00:00",
+      "fetched_at": "2027-01-02T09:01:32.827928+00:00",
       "source": "network"
     },
     {
       "name": "element_539",
-      "fetched_at": "2027-01-01T21:18:13.471441+00:00",
+      "fetched_at": "2027-01-02T09:01:32.832776+00:00",
       "source": "network"
     },
     {
       "name": "element_566",
-      "fetched_at": "2027-01-01T21:18:13.492651+00:00",
+      "fetched_at": "2027-01-02T09:01:32.837200+00:00",
       "source": "network"
     },
     {
       "name": "element_572",
-      "fetched_at": "2027-01-01T21:18:13.511293+00:00",
+      "fetched_at": "2027-01-02T09:01:32.842369+00:00",
       "source": "network"
     },
     {
       "name": "element_597",
-      "fetched_at": "2027-01-01T21:18:13.528718+00:00",
+      "fetched_at": "2027-01-02T09:01:32.923368+00:00",
       "source": "network"
     },
     {
       "name": "element_598",
-      "fetched_at": "2027-01-01T21:18:13.546395+00:00",
+      "fetched_at": "2027-01-02T09:01:32.929788+00:00",
       "source": "network"
     },
     {
       "name": "element_634",
-      "fetched_at": "2027-01-01T21:18:13.564150+00:00",
+      "fetched_at": "2027-01-02T09:01:32.935460+00:00",
       "source": "network"
     },
     {
       "name": "element_647",
-      "fetched_at": "2027-01-01T21:18:13.582893+00:00",
+      "fetched_at": "2027-01-02T09:01:32.941190+00:00",
       "source": "network"
     }
   ],
@@ -347,20 +347,20 @@
     {
       "rank": 1,
       "out_id": 60,
-      "in_id": 230,
+      "in_id": 334,
       "out": "Hill",
-      "in": "Branthwaite",
+      "in": "Muharemović",
       "position": "DEF",
       "out_team": "BOU",
-      "in_team": "EVE",
+      "in_team": "LEE",
       "sell_price": 5.8,
-      "buy_price": 5.5,
+      "buy_price": 5.6,
       "out_ep": 11.215162027619279,
-      "in_ep": 19.288637099468158,
-      "gain": 8.073475071848879,
-      "net_gain": 8.073475071848879,
-      "bank_after": 0.3,
-      "cumulative_gain": 8.073475071848879,
+      "in_ep": 20.150921271586604,
+      "gain": 8.935759243967325,
+      "net_gain": 8.935759243967325,
+      "bank_after": 0.2,
+      "cumulative_gain": 8.935759243967325,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -368,11 +368,11 @@
       "availability": 1.0,
       "starts": 1.0,
       "fixtures": [
-        "GW20 AVL (H)",
-        "GW21 COV (A)",
-        "GW22 BRE (H)",
-        "GW23 LIV (A)",
-        "GW24 NEW (H)"
+        "GW20 MCI (H)",
+        "GW21 TOT (A)",
+        "GW22 CHE (H)",
+        "GW23 COV (A)",
+        "GW24 BOU (H)"
       ]
     },
     {
@@ -384,14 +384,14 @@
       "position": "MID",
       "out_team": "BOU",
       "in_team": "EVE",
-      "sell_price": 6.6,
-      "buy_price": 6.6,
-      "out_ep": 14.00709247042149,
-      "in_ep": 20.320828220101447,
-      "gain": 6.313735749679957,
-      "net_gain": 6.313735749679957,
-      "bank_after": 0.3,
-      "cumulative_gain": 14.387210821528836,
+      "sell_price": 6.5,
+      "buy_price": 6.5,
+      "out_ep": 14.028013286012833,
+      "in_ep": 20.63819832838041,
+      "gain": 6.610185042367576,
+      "net_gain": 6.610185042367576,
+      "bank_after": 0.2,
+      "cumulative_gain": 15.545944286334901,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -409,20 +409,51 @@
     {
       "rank": 3,
       "out_id": 112,
-      "in_id": 449,
+      "in_id": 598,
       "out": "Van Hecke",
-      "in": "Hall",
+      "in": "Elvedi",
       "position": "DEF",
       "out_team": "TOT",
-      "in_team": "NEW",
+      "in_team": "LEE",
       "sell_price": 5.0,
-      "buy_price": 5.3,
+      "buy_price": 4.6,
       "out_ep": 13.020597518215581,
-      "in_ep": 18.218313427625347,
-      "gain": 5.197715909409766,
-      "net_gain": 5.197715909409766,
-      "bank_after": 0.0,
-      "cumulative_gain": 19.5849267309386,
+      "in_ep": 19.370025735006685,
+      "gain": 6.349428216791104,
+      "net_gain": 6.349428216791104,
+      "bank_after": 0.6,
+      "cumulative_gain": 21.895372503126005,
+      "hit_cost": 0,
+      "paid": false,
+      "worth_considering": true,
+      "matches": 5,
+      "availability": 1.0,
+      "starts": 0.9497650883140274,
+      "fixtures": [
+        "GW20 MCI (H)",
+        "GW21 TOT (A)",
+        "GW22 CHE (H)",
+        "GW23 COV (A)",
+        "GW24 BOU (H)"
+      ]
+    },
+    {
+      "rank": 4,
+      "out_id": 300,
+      "in_id": 412,
+      "out": "Walton",
+      "in": "Lammens",
+      "position": "GKP",
+      "out_team": "IPS",
+      "in_team": "MUN",
+      "sell_price": 4.4,
+      "buy_price": 4.7,
+      "out_ep": 12.48999712608122,
+      "in_ep": 17.589182236869846,
+      "gain": 5.099185110788625,
+      "net_gain": 5.099185110788625,
+      "bank_after": 0.3,
+      "cumulative_gain": 26.99455761391463,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -430,15 +461,15 @@
       "availability": 1.0,
       "starts": 1.0,
       "fixtures": [
-        "GW20 MUN (A)",
-        "GW21 FUL (H)",
-        "GW22 ARS (A)",
-        "GW23 BHA (H)",
-        "GW24 EVE (A)"
+        "GW20 NEW (H)",
+        "GW21 AVL (A)",
+        "GW22 LIV (H)",
+        "GW23 BRE (A)",
+        "GW24 CHE (H)"
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "out_id": 366,
       "in_id": 480,
       "out": "Wirtz",
@@ -448,12 +479,12 @@
       "in_team": "NFO",
       "sell_price": 7.9,
       "buy_price": 7.9,
-      "out_ep": 18.23511281645876,
-      "in_ep": 22.500158381059315,
-      "gain": 4.265045564600555,
-      "net_gain": 4.265045564600555,
-      "bank_after": 0.0,
-      "cumulative_gain": 23.849972295539157,
+      "out_ep": 18.25688184966517,
+      "in_ep": 22.53116168933459,
+      "gain": 4.274279839669418,
+      "net_gain": 4.274279839669418,
+      "bank_after": 0.3,
+      "cumulative_gain": 31.268837453584048,
       "hit_cost": 0,
       "paid": false,
       "worth_considering": true,
@@ -467,39 +498,8 @@
         "GW23 CHE (A)",
         "GW24 BRE (H)"
       ]
-    },
-    {
-      "rank": 5,
-      "out_id": 305,
-      "in_id": 304,
-      "out": "Davis",
-      "in": "O'Shea",
-      "position": "DEF",
-      "out_team": "IPS",
-      "in_team": "IPS",
-      "sell_price": 3.8,
-      "buy_price": 3.8,
-      "out_ep": 12.71853800161615,
-      "in_ep": 16.531177535877905,
-      "gain": 3.8126395342617556,
-      "net_gain": 3.8126395342617556,
-      "bank_after": 0.0,
-      "cumulative_gain": 27.662611829800912,
-      "hit_cost": 0,
-      "paid": false,
-      "worth_considering": true,
-      "matches": 5,
-      "availability": 1.0,
-      "starts": 1.0,
-      "fixtures": [
-        "GW20 COV (H)",
-        "GW21 BOU (A)",
-        "GW22 HUL (H)",
-        "GW23 AVL (A)",
-        "GW24 TOT (H)"
-      ]
     }
   ],
-  "plan_change": "แผนหลักเปลี่ยนจาก “ลำดับแรก: Hill → Vuskovic” หลังดึงข้อมูลและคำนวณ scenario ใหม่",
+  "plan_change": "แผนหลักเปลี่ยนจาก “ลำดับแรก: Hill → Branthwaite” หลังดึงข้อมูลและคำนวณ scenario ใหม่",
   "scenarios": []
 }
